@@ -2,11 +2,15 @@ name: First-action
 on: [workflow_dispatch]
 jobs:
   first-job:
-    - name: Print greeting
-      run: echo "Hello, world!"
-    - name: Print date
-      run: date
-    - name: Run multiple commands
-      run: |
-        echo "First command"
-        echo "Second command"
+    runs-on: ubuntu-latest
+    steps:
+       - name: Print greeting
+         run: echo "Hello, world!"
+       - name: Print date
+         run: date
+       - name: Run multiple commands
+         run: |
+          echo "First command"
+          echo "Second command"
+
+   
